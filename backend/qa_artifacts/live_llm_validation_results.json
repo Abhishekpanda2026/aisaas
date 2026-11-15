@@ -1,0 +1,15 @@
+{
+  "generated_at": "2026-11-14T16:15:57.186960+00:00",
+  "status": "BLOCKED_MISSING_CREDENTIALS",
+  "live_validation_passed": false,
+  "blocker": "Live LLM API credentials (LLM_API_KEY) are missing or placeholder in backend/.env and process environment variables; halting live execution without substituting mocked responses.",
+  "provider_configured": "openai_compatible",
+  "model_configured": "gpt-4o-mini",
+  "base_url_configured": "https://api.openai.com/v1",
+  "live_calls_executed": 0,
+  "baseline_summary": {
+    "scenario_count": 50,
+    "average_score": 100.0,
+    "acceptance_met": true
+  }
+}

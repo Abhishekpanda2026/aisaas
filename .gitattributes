@@ -1,0 +1,18 @@
+# Exclude local secrets, test artifacts, and VCS metadata from distributable archives (`git archive`)
+.env export-ignore
+.env.* export-ignore
+**/.env export-ignore
+**/.env.* export-ignore
+!.env.example -export-ignore
+!**/.env.example -export-ignore
+*.pem export-ignore
+*.key export-ignore
+*.p12 export-ignore
+*.pfx export-ignore
+*.secret export-ignore
+*.log export-ignore
+.git* export-ignore
+.dockerignore export-ignore
+**/.dockerignore export-ignore
+backend/.pytest_cache export-ignore
+backend/tests export-ignore
